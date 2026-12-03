@@ -14,8 +14,8 @@
       "bytes": 1337
     },
     "README.md": {
-      "sha256": "443f9454b04f68983f71aa53a29d4301c6c53f402be1a4c31b586c9fec329bdc",
-      "bytes": 46605
+      "sha256": "0fa483e366aa31ad266c2d5cc59c96e57ff4fac5f9af8f584b6dea4f87c30be7",
+      "bytes": 46566
     },
     "data/processed/adaptive_seattle_20261122/seattle.json": {
       "sha256": "92877867bff54c0b6663bdf5cb4b30d80e2e33277c31e21d775322f6b3a788ab",
@@ -614,8 +614,8 @@
       "bytes": 1572
     },
     "output/pdf/hawkes_criticality_report.pdf": {
-      "sha256": "c1f822311c19874aa01616d1e94223eeb75f1ce4276bbda925f29b30ba8e7e22",
-      "bytes": 356995
+      "sha256": "4dff8a8539c0624744e7e615f38d5978fa79836422c913080431bd60bfbf39b0",
+      "bytes": 356965
     },
     "output/pdf/r12_build.json": {
       "sha256": "528303ca36b373a7cb331ee24c44c59ded08358f62de961adf694cbcbb6bed18",
@@ -658,12 +658,12 @@
       "bytes": 908
     },
     "output/pdf/short_report_build.json": {
-      "sha256": "e19eb9f0da2726e5e7dc4396996c6805a9e767b8fd3e4a52b7d5b23d6f00e771",
+      "sha256": "d76511152324595a30eb7d1d1d7d7f459ff9beafcc401ff67f5880c2bcfa0101",
       "bytes": 4906
     },
     "output/pdf/short_report_qa.json": {
-      "sha256": "ab50e01e6d39285cd3077060ee85f11d6a4c382ea84d631245c60de656e5b086",
-      "bytes": 2011
+      "sha256": "9afd306a9fdf6f5434e83560fee83067833e6ad2351dd920989a2cc2efd61669",
+      "bytes": 2095
     },
     "pyproject.toml": {
       "sha256": "f24f62e8bfc36bbb96e6b4dc2d9d9062d31a39cd5f91791df8b8c51ac9bb3fce",
@@ -866,8 +866,8 @@
       "bytes": 1843
     },
     "report/short_report.json": {
-      "sha256": "66dee6d37774eadedb4a7150888a51143e775e6013397b004a44c6593eef836a",
-      "bytes": 59406
+      "sha256": "1959057fbcc80bcb1a17b680be46d8d4370062de32df1978967b9d2e012eea40",
+      "bytes": 59367
     },
     "reproducibility/documentation_archive.json": {
       "sha256": "2af7098fab241e97576e8b8f29fc3d7daac5d0930b87621ef51ddc6ee09c6e09",
@@ -3682,8 +3682,8 @@
       "bytes": 8765
     },
     "scripts/compose_short_report.py": {
-      "sha256": "0e796c18b6f4f618013cc33302b09c1adc2aac5ec0fd7de8fd9827adc936bd1f",
-      "bytes": 49035
+      "sha256": "6fc8aa79fc1352ce910950a81790d2635d23a31de5eb3ad8ddcb3c8c4b545cc7",
+      "bytes": 48996
     },
     "scripts/download_code_history.py": {
       "sha256": "14731523cd00b01b64e30be0ddb006fed030a627377f66dd9fdaa429814cdf35",

@@ -53,7 +53,7 @@
         },
         {
           "type": "paragraph",
-          "text": "[Этот же отчёт в PDF](output/pdf/hawkes_criticality_report.pdf). Подробная версия на 70 страниц и прежний README сохранены в [архиве](reproducibility/full_report_archive.zip)."
+          "text": "[Этот же отчёт в PDF](output/pdf/hawkes_criticality_report.pdf). Полная история опытов сохранена в [архиве](reproducibility/full_report_archive.zip)."
         }
       ]
     },
