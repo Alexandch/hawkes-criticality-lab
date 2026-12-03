@@ -34,17 +34,18 @@ def main():
             saved = json.loads((report / "assets/equations_manifest.json").read_text(encoding="utf-8"))
             assert digest(root / "scripts/render_readme_equations.py") == saved["renderer_sha256"]
             assert digest(report / "equations.json") == saved["source_sha256"]
-            assert len(formulas) == len(saved["equations"]) == 7
-            assert len(re.findall(r'(?ms)^<p align="center">\n\s*<img [^\n]+>\n</p>\n\n', text)) == 7, "formula HTML must be separated from Markdown"
-            for (name, width), record in zip(formulas, saved["equations"]):
+            assert len(formulas) == 1 and len(saved["equations"]) == 7
+            assert len(re.findall(r'(?ms)^<p align="center">\n\s*<img [^\n]+>\n</p>\n\n', text)) == 1, "formula HTML must be separated from Markdown"
+            for name, width in formulas:
+                record = next(item for item in saved['equations'] if item['file'] == name)
                 assert name == record["file"] and int(width) == record["display_width"]
                 content = (root / name).read_bytes()
                 assert content.startswith(b"\x89PNG\r\n\x1a\n") and digest(root / name) == record["sha256"]
                 assert [int.from_bytes(content[16:20], "big"), int.from_bytes(content[20:24], "big")] == record["pixel_size"]
-            assert text.count("n<sup>*</sup>") == 1
+            assert "рабочий порог" in text and "n=0.9" in text
             assert "итоговая редакция" in text.lower()
             figures = [int(v) for v in re.findall(r"(?m)^\*Рисунок (\d+)\.", text)]
-            assert figures == list(range(1, 8)), "figure captions must be sequential"
+            assert figures == [1, 2], "figure captions must be sequential"
         table_width = None
         in_code = False
         for number, line in enumerate(text.splitlines(), 1):
@@ -318,7 +319,7 @@ def main():
     for name, value in cad_pdf['source_sha256'].items():assert digest(root / name) == value
     cad_qa = json.loads((root / 'output/pdf/r16_qa.json').read_text(encoding='utf-8'))
     assert cad_qa['successful'] and cad_qa['sha256'] == cad_pdf['output_sha256']
-    print(f"Verified {len(documents)} Markdown documents, {links} local links, {len(manifest['assets'])+10} preserved figure copies, P1/R1-R16 results, concise20-page edition and full70-page archive.")
+    print(f"Verified {len(documents)} Markdown documents, {links} local links, {len(manifest['assets'])+10} historical figures, P1/R1-R16 results, readable16-page edition and full70-page archive.")
 
 
 if __name__ == "__main__":

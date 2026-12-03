@@ -1,0 +1,17 @@
+{
+  "renderer_sha256": "e78dba80a69b072c400798225ab6d238f3653c56e5ae8e10214d3addb64dcb1c",
+  "source_sha256": {
+    "results/indicators_final/summary.csv": "dd96d57fc54dd72bd2f3d51cbef9bcfe05ad99688d131340914eb528f42f99f6",
+    "results/selective_austin_detector/metrics.csv": "9297a68219a188c2d6886622c208e68dc72c6d7d8df01b28462568207db9ca2d"
+  },
+  "assets": [
+    {
+      "file": "report/assets/defense_process.png",
+      "sha256": "bb9130c35591ec2d566e421265fcdb81b9eae51fbeb8b0b42dc547adb7e03566"
+    },
+    {
+      "file": "report/assets/defense_alarm.png",
+      "sha256": "6b633c0f4e4e3ccd670584b6f7e25a5ce67e9adf38d4fcee0f284bcfb65726db"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 """Build the sole README and concise PDF from the same structured manuscript."""
 from __future__ import annotations
 import hashlib,json,re,shutil
+from datetime import date
 from html import escape
 from pathlib import Path
 from reportlab.lib import colors
@@ -40,10 +41,12 @@ def markdown(document,equations):
 def pdf_text(value,root):
     value=value.translate(str.maketrans({'–':'-','—':'-','−':'-','‑':'-'}));value=escape(value)
     value=value.replace('&lt;sup&gt;','<sup>').replace('&lt;/sup&gt;','</sup>')
+    value=re.sub(r'(?<=\d) (?=\d)','&#160;',value)
     value=re.sub(r'\*\*(.+?)\*\*',r'<b>\1</b>',value)
     def link(match):
         label,target=match.groups()
-        if not re.match(r'[a-z]+://',target):target='https://github.com/Alexandch/hawkes-criticality-lab/blob/main/'+target
+        if target.startswith('#'):target='https://github.com/Alexandch/hawkes-criticality-lab/blob/main/README.md'+target
+        elif not re.match(r'[a-z]+://',target):target='https://github.com/Alexandch/hawkes-criticality-lab/blob/main/'+target
         return f'<link href="{target}" color="#225b88">{label}</link>'
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,value)
 
@@ -72,7 +75,7 @@ def main():
     width,height=A4;frame_width=width-36*mm
     def footer(canvas,current):
         canvas.saveState();canvas.setFont('ShortTimes',8);canvas.setFillColor(colors.HexColor('#52616e'))
-        canvas.drawString(18*mm,12*mm,'Hawkes Criticality Lab - основной отчёт, 22.11.2026')
+        canvas.drawString(18*mm,12*mm,'Hawkes Criticality Lab - отчёт для защиты, '+date.fromisoformat(document['date']).strftime('%d.%m.%Y'))
         canvas.drawRightString(width-18*mm,12*mm,str(current.page));canvas.restoreState()
     doc.addPageTemplates(PageTemplate(id='main',frames=[Frame(18*mm,24*mm,frame_width,height-44*mm,leftPadding=0,rightPadding=0,topPadding=0,bottomPadding=0)],onPage=footer))
     story=[]
@@ -104,10 +107,10 @@ def main():
             elif kind=='code':story.append(Preformatted(block['text'],code))
             else:raise ValueError(kind)
     doc.build(story);reader=PdfReader(path)
-    if len(reader.pages)!=document['expected_pages'] or [r['page'] for r in positions]!=list(range(1,21)):
+    if len(reader.pages)!=document['expected_pages'] or [r['page'] for r in positions]!=list(range(1,len(document['pages'])+1)):
         raise ValueError(f'Unexpected page flow: {len(reader.pages)}pages; sections={positions}')
     target=root/'output/pdf/hawkes_criticality_report.pdf';shutil.copyfile(path,target)
-    sources=[source,root/'scripts/compose_short_report.py',root/'reproducibility/full_report_archive.json',root/'report/equations.json',root/'report/assets/equations_manifest.json']
+    sources=[source,root/'scripts/compose_short_report.py',root/'scripts/render_defense_figures.py',root/'report/assets/defense_manifest.json',root/'reproducibility/full_report_archive.json',root/'report/equations.json',root/'report/assets/equations_manifest.json']
     sources += [root/name for name in used_assets]
     for name in ['n_estimation_accuracy/summary.csv','background_comparison/summary.csv','indicators_final/summary.csv','genealogical_clusters/summary.csv',
         'extended_neural/metrics.json','spatiotemporal_forecast/test_metrics.csv','expanded_district_detector/headline.csv','delay_forecast_detector/metrics.csv',
