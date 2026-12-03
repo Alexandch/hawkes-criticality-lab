@@ -1,6 +1,6 @@
 {
-  "source_sha256": "5410ff0df81643df9e3f722ead07ae907896c6204e21f1d6b7bc27b061d3478e",
-  "renderer_sha256": "f45f913ae1f0ab12ae9382a857dd92613b91689b0612e3ec09b1078862d34a20",
+  "source_sha256": "832e63c093c3527716415357688a7f5bbe44f84163e838cc3cfbe4b516476ea5",
+  "renderer_sha256": "ad16771b55a48af3cab7e497d975fd55ff922883055718338173af3e5aade7c8",
   "equations": [
     {
       "id": "hawkes_intensity",
@@ -71,6 +71,36 @@
         193
       ],
       "display_width": 530
+    },
+    {
+      "id": "poisson_counts",
+      "file": "report/assets/equation_08_poisson.png",
+      "sha256": "c99f6ff490dc0e966eb71b77da6739c22e9c00617df7c6925508dca528e86957",
+      "pixel_size": [
+        764,
+        156
+      ],
+      "display_width": 204
+    },
+    {
+      "id": "mean_absolute_error",
+      "file": "report/assets/equation_09_absolute_error.png",
+      "sha256": "7b8fc3f69b3c2c473f8856b000193fbc401d8fa1dde6eee15a23093aca07d178",
+      "pixel_size": [
+        693,
+        227
+      ],
+      "display_width": 185
+    },
+    {
+      "id": "excess_threshold",
+      "file": "report/assets/equation_10_excess_threshold.png",
+      "sha256": "d9d95a80de916f16a9a5b3c91989f24fbc3a8cb87dd9ece13c9b822a5d255962",
+      "pixel_size": [
+        751,
+        118
+      ],
+      "display_width": 200
     }
   ]
 }

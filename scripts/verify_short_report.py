@@ -18,17 +18,20 @@ def verify(root):
     historical=json.loads((root/'output/pdf/r16_build.json').read_text(encoding='utf-8'))
     assert full['pages']==70 and historical['output_sha256']==full['files']['full_report/hawkes_criticality_report.pdf']['sha256']
     build=json.loads((root/'output/pdf/short_report_build.json').read_text(encoding='utf-8'))
-    assert build['pages']==16 and build['full_edition_pages']==70 and not build['experimental_results_changed']
+    source=json.loads((root/'report/short_report.json').read_text(encoding='utf-8'))
+    pages = len(source['pages'])
+    assert build['pages'] == source['expected_pages'] == pages
+    assert build['full_edition_pages']==70 and not build['experimental_results_changed']
     assert build['readme_sha256']==digest(root/'README.md')
     assert build['output_sha256']==digest(root/'output/pdf/hawkes_criticality_report.pdf')
     assert build['builder_sha256']==digest(root/'scripts/build_short_report.py')
     assert build['archive_sha256']==digest(archive)
     for name,value in build['source_sha256'].items():assert digest(root/name)==value,name
-    assert [r['page'] for r in build['sections']]==list(range(1,17))
-    source=json.loads((root/'report/short_report.json').read_text(encoding='utf-8'))
-    text=(root/'README.md').read_text(encoding='utf-8');assert len(source['pages'])==16
+    page_numbers = list(range(1, pages + 1))
+    assert [r['page'] for r in build['sections']] == page_numbers
+    text=(root/'README.md').read_text(encoding='utf-8')
     assert len(text.split())==build['readme_words'] and len(text.split())<len(original.split())*.4
-    position=0;figure_numbers=[];equations=[]
+    position=0;figure_numbers=[];figure_files=[];equations=[]
     for page in source['pages']:
         needle='#'*page['level']+' '+page['title'];position=text.index(needle,position)+len(needle)
         for block in page['blocks']:
@@ -38,15 +41,16 @@ def verify(root):
             elif kind in ('list','references'):
                 for item in block['items']:position=text.index(item,position)+len(item)
             elif kind=='figure':
-                figure_numbers.append(block['number']);assert (root/block['file']).is_file()
+                figure_numbers.append(block['number']);figure_files.append(block['file'])
                 needle=f'*Рисунок {block["number"]}. {block["caption"]}*';position=text.index(needle,position)+len(needle)
             elif kind=='equation':equations.append(block['id'])
             elif kind=='table':
                 for row in [block['headers']]+block['rows']:
                     needle='| '+' | '.join(row)+' |';position=text.index(needle,position)+len(needle)
             else:raise ValueError(kind)
-    assert figure_numbers == [1, 2, 3, 4]
-    assert equations == ['hawkes_intensity', 'stationary_mean', 'log_likelihood', 'cluster_moments', 'warning_horizon']
+    assert figure_numbers == list(range(1, 11))
+    assert equations == ['poisson_counts', 'hawkes_intensity', 'stationary_mean', 'log_likelihood',
+                         'mean_absolute_error', 'cluster_moments', 'changing_intensity', 'warning_horizon', 'excess_threshold']
     saved_equations = json.loads((root/'report/assets/equations_manifest.json').read_text(encoding='utf-8'))
     equation_files = {item['id']: item['file'] for item in saved_equations['equations']}
     assert re.findall(r'<img src="(report/assets/equation_[^"\n]+\.png)"', text) == [equation_files[name] for name in equations]
@@ -60,6 +64,7 @@ def verify(root):
         titles=[re.sub(r'[^\w\s-]','',page['title'].lower()).replace(' ','-') for page in source['pages']]
         assert anchor in titles,anchor
     figures=json.loads((root/'report/assets/defense_manifest.json').read_text(encoding='utf-8'))
+    assert figure_files == [item['file'] for item in figures['assets']]
     assert digest(root/'scripts/render_defense_figures.py')==figures['renderer_sha256']
     for name,value in figures['source_sha256'].items():assert digest(root/name)==value
     for item in figures['assets']:assert digest(root/item['file'])==item['sha256']
@@ -79,9 +84,9 @@ def verify(root):
     assert int(extra['true_positives'])-int(basic['true_positives'])==45
     assert int(basic['false_positives'])==778 and int(extra['false_positives'])==1058
     qa=json.loads((root/'output/pdf/short_report_qa.json').read_text(encoding='utf-8'))
-    assert qa['successful'] and qa['pages']==16 and qa['sha256']==build['output_sha256']
-    assert qa['visual_reviewed_pages']==list(range(1,17))
-    return dict(pages=16,full_pages=70,readme_words=len(text.split()),original_words=len(original.split()),archive_pdf_sha256=historical['output_sha256'])
+    assert qa['successful'] and qa['pages'] == pages and qa['sha256']==build['output_sha256']
+    assert qa['visual_reviewed_pages'] == page_numbers
+    return dict(pages=pages,full_pages=70,readme_words=len(text.split()),original_words=len(original.split()),archive_pdf_sha256=historical['output_sha256'])
 
 
 if __name__=='__main__':print(json.dumps(verify(Path(__file__).resolve().parents[1])))

@@ -1,7 +1,7 @@
 {
   "successful": true,
-  "pages": 16,
-  "sha256": "7d357ccc7f86d7d27d3536fb31fc5b8e24f654bfb15eb17c40fc850d7c5659bf",
+  "pages": 17,
+  "sha256": "56b108a21435f92657cc45a6de49d53dbf707687c75aabba4533ffbbd2dc92d0",
   "visual_reviewed_pages": [
     1,
     2,
@@ -18,28 +18,30 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
   "out_of_bounds_pages": [],
   "replacement_character_pages": [],
   "missing_glyph_pages": [],
   "rendered_page_sha256": {
-    "illustrated-release-01.png": "ffcbf020a87d4afdf411eb55988d6639c1873c1250bd89b73731bc81995eacd7",
-    "illustrated-release-02.png": "f0c22dcaadc88106a5f2748766310edaeff7956ea0c3bb3a8214e1c847966ebc",
-    "illustrated-release-03.png": "9ba14edc6db32901cb9ceb10f886216f4842ce99b78223e29f3abfac04fb1956",
-    "illustrated-release-04.png": "2928613dea0192d59384b4425fe9728a636e1f171bd10082600b1ccbf991eba6",
-    "illustrated-release-05.png": "c4e116ea89febcac5c53ac79eac5cc5f05305322bd3bc0db9557b760853e87ee",
-    "illustrated-release-06.png": "ac91f88f5da702cb2f815cc8bb7c6a9f894dad33376cd91a9a97ab426abc0399",
-    "illustrated-release-07.png": "ba3cd20b38a3dfaa9282e274909ea33626a95abdb0acd3ad459f54aad89dfd21",
-    "illustrated-release-08.png": "0f495a38565fd529734b8be5a0b86f3c3d8b0bf087846bd04d6b38f12a406524",
-    "illustrated-release-09.png": "20f5b024075ed9575f2b179d03f38099188ad992c5afeb6c2465b03f8704d880",
-    "illustrated-release-10.png": "eabc01b66a4bf35a48242dddfc5923c0aeafbe8353f3770f3f551b40ddd49fd6",
-    "illustrated-release-11.png": "f0e911851204036f4488ff222ea87090b9fca23a6d74fc8e414858612f13c9a2",
-    "illustrated-release-12.png": "2992b6fcdabf16048c6e6f62650a7e65c6d70531b7c737f7b9a42f91bc9f4b81",
-    "illustrated-release-13.png": "1026b08a315b1b91fcd51476fe306646f6036945f00c1a20b329028e0afec14f",
-    "illustrated-release-14.png": "27db4806c07aab783ddf10ec3e553d193371eb326439350f834835e957051bd3",
-    "illustrated-release-15.png": "8ff2ce6cc740a9aa2cf61fd22895a594a6a7e2016570746655fe3b09569a4ac8",
-    "illustrated-release-16.png": "414713f0eef8b8cf9393ccc858e1373939acec07bb75f62d180acd0ac6fa096a"
+    "expanded-20261204-01.png": "53eb82a54d29a6ab6b470fe8d1a4be05b2b1c0d3d31334ed73148e429392e75c",
+    "expanded-20261204-02.png": "e7a0f0393aadcbf692346d69c5020679c1e7ebd1b47a6389329c2f67dca40cea",
+    "expanded-20261204-03.png": "7ba3e43ef93d839bd88951996e30e2d6ee0e009bd640401721fecb5ade3b9664",
+    "expanded-20261204-04.png": "0c949f7d0c008c569a1f0b64b005c3845794d5af824ad69b9c1f9a9e71e99b11",
+    "expanded-20261204-05.png": "2c8d04c5dc244a50fbfe4ad6ed033ee02fcc1bc0da380b1374d4e920ae3048f2",
+    "expanded-20261204-06.png": "7f30c580cb18e0dfecf58b8c19de604ecdb7aa336af1737b2d9070c61c7aa764",
+    "expanded-20261204-07.png": "7e7c5e3d8295f9b2b297c2d013e9c8a097a63636f8f5cb37e56f46346c60eff2",
+    "expanded-20261204-08.png": "9e9fd32db259048225e686b3299527d038cddb61502fb8fc0b7ca53208f47c9b",
+    "expanded-20261204-09.png": "1fb0effc70c3ef2ff3faceaa4221b6f8a0ec84c87a2196022e2b4dbe2f6d0e61",
+    "expanded-20261204-10.png": "459464c1fd72bee51cd5e22b6d413d4c39c788e4239e8f856949b8d245e3b088",
+    "expanded-20261204-11.png": "cc21fa6718b328eadf013450cdf27485cc2fc54e28d943ca0f8f5447ea31fa0f",
+    "expanded-20261204-12.png": "2808dcf077a1a82cf8f3011a8fbc9026a15c1b0860e34b5243a2c9dab218487e",
+    "expanded-20261204-13.png": "9392f8fb5574b6757e163a4e1f62a898ba3da5200478fb1976b0232c69eb78ea",
+    "expanded-20261204-14.png": "8948fb2d9cc1979dbcb7d82ccb9af0c21a9cf62afc07aa7f7d5ea32006dc514c",
+    "expanded-20261204-15.png": "145023815666c8279e055911e15b9f0f0b10aae99120c04f1a9a3b8be6fdb74f",
+    "expanded-20261204-16.png": "950853ffc0fb0de4a08dfacdc03580d2ce398989497a4b70a6da5e637a13678d",
+    "expanded-20261204-17.png": "e726e595727ce3328387e251bbee83bceeafdf2457e1564d30d245f77ec294d7"
   },
-  "notes": "All pages rendered at 90 dpi. Changed pages 1, 3, 4, 8, 9 and 12 inspected. Other page renders are byte-identical to the visually reviewed prior edition. Four charts and five equations; no clipping or missing glyphs."
+  "notes": "All 17 pages rendered at 90 dpi. Reviewed the added page and 10 modified page bodies; other page bodies identical to prior reviewed renders. All footers, 10 charts and 9 equations checked."
 }

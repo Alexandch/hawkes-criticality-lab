@@ -14,13 +14,13 @@ def main():
     if args.verify:
         saved=json.loads(manifest.read_text(encoding='utf-8'))
         assert saved['source_sha256']==digest(source) and saved['renderer_sha256']==digest(Path(__file__))
-        assert len(saved['equations'])==len(definitions)==7
+        assert len(saved['equations']) == len(definitions)
         for definition,record in zip(definitions,saved['equations']):
             assert definition['id']==record['id'] and definition['file']==record['file']
             content=(root/record['file']).read_bytes();assert content.startswith(b'\x89PNG\r\n\x1a\n')
             assert hashlib.sha256(content).hexdigest()==record['sha256']
             assert [int.from_bytes(content[16:20],'big'),int.from_bytes(content[20:24],'big')]==record['pixel_size']
-        print('Verified seven static formula images, sources and renderer.')
+        print(f'Verified {len(definitions)} static formula images, sources and renderer.')
         return
     import matplotlib
     matplotlib.use('Agg')
@@ -42,7 +42,7 @@ def main():
                 pixels=[paper.width,paper.height]
             records.append(dict(id=definition['id'],file=definition['file'],sha256=digest(path),pixel_size=pixels,display_width=round(pixels[0]/3.75)))
     manifest.write_text(json.dumps(dict(source_sha256=digest(source),renderer_sha256=digest(Path(__file__)),equations=records),ensure_ascii=False,indent=2),encoding='utf-8')
-    print('Rendered seven static PNG equations at 300 dpi.')
+    print(f'Rendered {len(records)} static PNG equations at 300 dpi.')
 
 
 if __name__=='__main__':main()

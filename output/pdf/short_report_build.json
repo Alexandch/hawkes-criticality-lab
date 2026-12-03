@@ -1,29 +1,39 @@
 {
-  "edition": "illustrated_defense_20261203",
-  "pages": 16,
+  "edition": "illustrated_defense_20261204",
+  "pages": 17,
   "full_edition_pages": 70,
-  "readme_words": 3761,
-  "readme_sha256": "1bd8d1a59d33f404938c0c24b87f4e38cfe03a92e917118b44366613d4dc068e",
-  "output_sha256": "7d357ccc7f86d7d27d3536fb31fc5b8e24f654bfb15eb17c40fc850d7c5659bf",
+  "readme_words": 4219,
+  "readme_sha256": "852ef231c0022c49a81a2597490e545dc025c4bfcc8244d997cc98fabd273f91",
+  "output_sha256": "56b108a21435f92657cc45a6de49d53dbf707687c75aabba4533ffbbd2dc92d0",
   "builder_sha256": "4da9364d0fa33f9fb39d299b418fbe5b335af344b629e5cc224aab76b4dd10ef",
   "archive_sha256": "7601015ca34b0dcbe3cb5491f4c1408ba7420a43ca6957357a0c7da81fd543e5",
   "source_sha256": {
-    "report/short_report.json": "ba399f579dd38ee2097b719c00c6109ef650ef1e2e9fc0783ea7a4cb5bbd198b",
-    "scripts/compose_short_report.py": "b0f00631f144a56471b584daa416de5c443f555ddc517b9e44e463bf3f1fb046",
-    "scripts/render_defense_figures.py": "76f1679badcd3a48cbbcf95ef1833ba3721f7ed86082321217ca98083e167455",
-    "report/assets/defense_manifest.json": "9ee00c4b8dec3f6a8ca578161253682fe840d3f9393f8ec2af16eabc6a173942",
+    "report/short_report.json": "e66e8e69acb17380739eeb0fd9e4412ed9b1757b84387520f143ebcb0ca566bf",
+    "scripts/compose_short_report.py": "9c6dd2dc491f6c22a7e3476917c0f2d1b3e8185aca4273dfed4b0b3e0b7b81f5",
+    "scripts/render_defense_figures.py": "539f1b508a3564366ddf606b29f3ad0ad344995c0e45837a21b1dba9f189c094",
+    "report/assets/defense_manifest.json": "f295b7d8a4b7d756f0d9fdf3c50a5dfb65864171c5257beff25ea5d7bc176690",
     "reproducibility/full_report_archive.json": "d1743974986ab3ce2e36c3bbe658bc9b7b01127055c0da3791df129a2a73558b",
-    "report/equations.json": "5410ff0df81643df9e3f722ead07ae907896c6204e21f1d6b7bc27b061d3478e",
-    "report/assets/equations_manifest.json": "435fd513978b301ae3cbc00c51c7f7d078d61fc59676589dbf06641363f066f7",
+    "report/equations.json": "832e63c093c3527716415357688a7f5bbe44f84163e838cc3cfbe4b516476ea5",
+    "report/assets/equations_manifest.json": "6e96cd8ee259cc2c7f1669addd597bdc29081924a6213cebcc6f08c3f971111f",
+    "report/assets/defense_examples.png": "fa101559763e07ad99422616626f08db5956b0e446313a6a457457bd62e14da0",
+    "report/assets/equation_08_poisson.png": "c99f6ff490dc0e966eb71b77da6739c22e9c00617df7c6925508dca528e86957",
     "report/assets/equation_01_hawkes.png": "56d87eb07fe4b6999d7066ada04c70dcb997e8d0711052f4cb5904ee207d6f90",
     "report/assets/equation_02_mean.png": "14b5b35648e6042f6c2ade4c6b775e7023af5f5f3a657efd67cc83fdb5b2a3a4",
     "report/assets/equation_04_likelihood.png": "66da2ecea91ad2be74ed6dbb9157eff382ac1cc7a49705176ce906d603322945",
+    "report/assets/equation_09_absolute_error.png": "7b8fc3f69b3c2c473f8856b000193fbc401d8fa1dde6eee15a23093aca07d178",
     "report/assets/defense_process.png": "bb9130c35591ec2d566e421265fcdb81b9eae51fbeb8b0b42dc547adb7e03566",
     "report/assets/defense_estimation.png": "efc52082bfc339b65d4fbc16a1797f95f5ea29d5fa75a5e96683277d29773704",
+    "report/assets/defense_background.png": "1eb5e785b842a443ab4cf724fabf14965357810b294a646adf83ba30acb7b348",
     "report/assets/equation_06_clusters.png": "5f8ab4351b62d0a4f0e9bc5ed54b33bbfa57fb7f258996c6c13fd996860039f7",
+    "report/assets/defense_clusters.png": "986e61e8fb2893937ab90ce6549b4ef3856f298d869e3b0474d1b8dae9d7746d",
+    "report/assets/equation_03_changing.png": "50e747d951a86de78010815aee8bed46d822776fb23a0da303449d2fd9ec8b30",
     "report/assets/equation_05_horizon.png": "3485140969cfeef9710de445126973724b3e040bc41861f7546e393ce7cde2a3",
     "report/assets/defense_warning.png": "4c3f65f1cd113300d898baaddb7d3efcaf074e9f73bbf1f6e6b420e4ac2eca3d",
+    "report/assets/equation_10_excess_threshold.png": "d9d95a80de916f16a9a5b3c91989f24fbc3a8cb87dd9ece13c9b822a5d255962",
+    "report/assets/defense_city_errors.png": "9655982020e516388c787e0e21d2b9ed53658aef4907c1fbc80a118258e48162",
+    "report/assets/defense_austin_criteria.png": "ff349dbf92209689a8afd8f7370e6029b29005f01fd6728d5d1821be052f859c",
     "report/assets/defense_alarm.png": "6b633c0f4e4e3ccd670584b6f7e25a5ce67e9adf38d4fcee0f284bcfb65726db",
+    "report/assets/defense_dispatch.png": "5234ec1135352c9a562b923a8c487081596c132dc26736e3432eec2ba589c94d",
     "results/n_estimation_accuracy/summary.csv": "a71e44d7a4af6f16ed705ce52985a68260a5e0516721074ffd386a34c2ba4451",
     "results/background_comparison/summary.csv": "986a1db7e73a2447b70f9b54c1d28dd717d6fb868a5cea282550040381b8c355",
     "results/indicators_final/summary.csv": "dd96d57fc54dd72bd2f3d51cbef9bcfe05ad99688d131340914eb528f42f99f6",
@@ -69,36 +79,40 @@
       "page": 8
     },
     {
-      "title": "6.2. Смогла ли нейросеть предупредить заранее",
+      "title": "6.2. Как растут цепочки событий",
       "page": 9
     },
     {
-      "title": "7. Что прогнозировали по районам и шести часам",
+      "title": "6.3. Смогла ли нейросеть предупредить заранее",
       "page": 10
     },
     {
-      "title": "7.1. Остин 2025: первая отдельная проверка",
+      "title": "7. Что прогнозировали по районам и шести часам",
       "page": 11
     },
     {
-      "title": "7.2. Остин 2026: меньше ложных тревог, больше пропусков",
+      "title": "7.1. Остин 2025: первая отдельная проверка",
       "page": 12
     },
     {
-      "title": "7.3. Помогли ли дополнительные вызовы и погода",
+      "title": "7.2. Остин 2026: меньше ложных тревог, больше пропусков",
       "page": 13
     },
     {
-      "title": "8. Короткие ответы для защиты",
+      "title": "7.3. Помогли ли дополнительные вызовы и погода",
       "page": 14
     },
     {
-      "title": "9. Откуда взяли числа и как повторить проверку",
+      "title": "8. Короткие ответы для защиты",
       "page": 15
     },
     {
-      "title": "Термины в файлах и основные источники",
+      "title": "9. Откуда взяли числа и как повторить проверку",
       "page": 16
+    },
+    {
+      "title": "Термины в файлах и основные источники",
+      "page": 17
     }
   ],
   "experimental_results_changed": false

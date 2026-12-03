@@ -1,12 +1,23 @@
 {
-  "renderer_sha256": "76f1679badcd3a48cbbcf95ef1833ba3721f7ed86082321217ca98083e167455",
+  "renderer_sha256": "539f1b508a3564366ddf606b29f3ad0ad344995c0e45837a21b1dba9f189c094",
   "source_sha256": {
+    "results/indicators_final/counts.npz": "0a4b83e1bcd96ca5935c9582b7e0dee79e7c25aa2a7c34b75666a6cf31b39920",
+    "results/indicators_final/protocol.json": "93bb25775d64bbd5cecd238f1b4926152cc6c6e56531c1238432ad9e140ec61d",
     "results/indicators_final/summary.csv": "dd96d57fc54dd72bd2f3d51cbef9bcfe05ad99688d131340914eb528f42f99f6",
-    "results/selective_austin_detector/metrics.csv": "9297a68219a188c2d6886622c208e68dc72c6d7d8df01b28462568207db9ca2d",
     "results/n_estimation_accuracy/summary.csv": "a71e44d7a4af6f16ed705ce52985a68260a5e0516721074ffd386a34c2ba4451",
-    "results/extended_neural/metrics.json": "cfa0189a6b501065ed276d2765bb92669c5af4dadddf60213ecb4b19b36621eb"
+    "results/background_comparison/summary.csv": "986a1db7e73a2447b70f9b54c1d28dd717d6fb868a5cea282550040381b8c355",
+    "results/genealogical_clusters/summary.csv": "7896c11997b0bf6a0d0029eade23a627cce7aeb8f455dededa8c872a2c247715",
+    "results/extended_neural/metrics.json": "cfa0189a6b501065ed276d2765bb92669c5af4dadddf60213ecb4b19b36621eb",
+    "results/spatiotemporal_forecast/test_metrics.csv": "cc54ca617f523425e85fc1248295a0df581ad243ddbfd774a03ce34e7566087e",
+    "results/delay_forecast_detector/metrics.csv": "ef2260b7883a7e286dffe76c750be8e25b1ebab238b80623aabd404587c6d931",
+    "results/selective_austin_detector/metrics.csv": "9297a68219a188c2d6886622c208e68dc72c6d7d8df01b28462568207db9ca2d",
+    "results/cad_context_detector/metrics.csv": "5d602a3a0a67982a74653590237443c8aaf4f3e9992aa8ad97c0f3d713edfbec"
   },
   "assets": [
+    {
+      "file": "report/assets/defense_examples.png",
+      "sha256": "fa101559763e07ad99422616626f08db5956b0e446313a6a457457bd62e14da0"
+    },
     {
       "file": "report/assets/defense_process.png",
       "sha256": "bb9130c35591ec2d566e421265fcdb81b9eae51fbeb8b0b42dc547adb7e03566"
@@ -16,12 +27,32 @@
       "sha256": "efc52082bfc339b65d4fbc16a1797f95f5ea29d5fa75a5e96683277d29773704"
     },
     {
+      "file": "report/assets/defense_background.png",
+      "sha256": "1eb5e785b842a443ab4cf724fabf14965357810b294a646adf83ba30acb7b348"
+    },
+    {
+      "file": "report/assets/defense_clusters.png",
+      "sha256": "986e61e8fb2893937ab90ce6549b4ef3856f298d869e3b0474d1b8dae9d7746d"
+    },
+    {
       "file": "report/assets/defense_warning.png",
       "sha256": "4c3f65f1cd113300d898baaddb7d3efcaf074e9f73bbf1f6e6b420e4ac2eca3d"
     },
     {
+      "file": "report/assets/defense_city_errors.png",
+      "sha256": "9655982020e516388c787e0e21d2b9ed53658aef4907c1fbc80a118258e48162"
+    },
+    {
+      "file": "report/assets/defense_austin_criteria.png",
+      "sha256": "ff349dbf92209689a8afd8f7370e6029b29005f01fd6728d5d1821be052f859c"
+    },
+    {
       "file": "report/assets/defense_alarm.png",
       "sha256": "6b633c0f4e4e3ccd670584b6f7e25a5ce67e9adf38d4fcee0f284bcfb65726db"
+    },
+    {
+      "file": "report/assets/defense_dispatch.png",
+      "sha256": "5234ec1135352c9a562b923a8c487081596c132dc26736e3432eec2ba589c94d"
     }
   ]
 }

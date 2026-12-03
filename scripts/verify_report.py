@@ -34,7 +34,7 @@ def main():
             saved = json.loads((report / "assets/equations_manifest.json").read_text(encoding="utf-8"))
             assert digest(root / "scripts/render_readme_equations.py") == saved["renderer_sha256"]
             assert digest(report / "equations.json") == saved["source_sha256"]
-            assert len(formulas) == 5 and len(saved["equations"]) == 7
+            assert len(formulas) == 9 and len(saved["equations"]) == 10
             assert len(re.findall(r'(?m)^<p align="center">\n\s*<img [^\n]+>\n</p>\n\n', text)) == len(formulas), "formula HTML must be separated from Markdown"
             for name, width in formulas:
                 record = next(item for item in saved['equations'] if item['file'] == name)
@@ -44,7 +44,7 @@ def main():
                 assert [int.from_bytes(content[16:20], "big"), int.from_bytes(content[20:24], "big")] == record["pixel_size"]
             assert "рабочий порог" in text and "n=0.9" in text
             figures = [int(v) for v in re.findall(r"(?m)^\*Рисунок (\d+)\.", text)]
-            assert figures == [1, 2, 3, 4], "figure captions must be sequential"
+            assert figures == list(range(1, 11)), "figure captions must be sequential"
         table_width = None
         in_code = False
         for number, line in enumerate(text.splitlines(), 1):
@@ -318,7 +318,7 @@ def main():
     for name, value in cad_pdf['source_sha256'].items():assert digest(root / name) == value
     cad_qa = json.loads((root / 'output/pdf/r16_qa.json').read_text(encoding='utf-8'))
     assert cad_qa['successful'] and cad_qa['sha256'] == cad_pdf['output_sha256']
-    print(f"Verified {len(documents)} Markdown documents, {links} local links, {len(manifest['assets'])+10} historical figures, P1/R1-R16 results, readable16-page edition and full70-page archive.")
+    print(f"Verified {len(documents)} Markdown documents, {links} local links, {len(manifest['assets'])+10} historical figures, P1/R1-R16 results, {concise['pages']}-page edition and full 70-page archive.")
 
 
 if __name__ == "__main__":

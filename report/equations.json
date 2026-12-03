@@ -41,6 +41,24 @@
       "file": "report/assets/equation_07_district.png",
       "latex": "\\widehat{m}_{d,t}=cB_{d,t}+aX_{d,t}+b\\sum_j W'_{dj}X_{j,t},\\qquad a,b\\geq0,\\quad a+b\\leq0.99.",
       "alt": "m̂(d,t) = cB(d,t) + aX(d,t) + bΣⱼW′(d,j)X(j,t); a,b ≥ 0; a+b ≤ 0.99"
+    },
+    {
+      "id": "poisson_counts",
+      "file": "report/assets/equation_08_poisson.png",
+      "latex": "P(N_{\\Delta t}=k)=e^{-\\mu\\Delta t}\\frac{(\\mu\\Delta t)^k}{k!}",
+      "alt": "Вероятность k событий за интервал Δt равна exp(−μΔt) × (μΔt) в степени k / k!"
+    },
+    {
+      "id": "mean_absolute_error",
+      "file": "report/assets/equation_09_absolute_error.png",
+      "latex": "\\mathrm{MAE}=\\frac{1}{M}\\sum_{i=1}^{M}\\left|\\widehat{y}_i-y_i\\right|",
+      "alt": "Средняя абсолютная ошибка равна сумме модулей разностей между оценками и фактом, делённой на число сравнений M"
+    },
+    {
+      "id": "excess_threshold",
+      "file": "report/assets/equation_10_excess_threshold.png",
+      "latex": "K=\\left\\lceil B+\\max(2, B/2)\\right\\rceil",
+      "alt": "Порог K равен обычному уровню B плюс максимум из 2 и B/2, с округлением вверх"
     }
   ]
 }
