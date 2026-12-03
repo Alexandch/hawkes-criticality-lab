@@ -1,16 +1,16 @@
 {
-  "source_sha256": "aa11662a31b371b90a362d86be5b10f4b7d8bfd9591b41c4dd11d71e0457b4c6",
+  "source_sha256": "f97e93f9922e486c51c0dcc256554d564e4a1780373683518e17e98b260483ac",
   "renderer_sha256": "7f4d91deaa8b28a43bd18d2ad69404c5ffcad15a6580e6495a9671313cfde75a",
   "equations": [
     {
       "id": "hawkes_intensity",
       "file": "report/assets/equation_01_hawkes.png",
-      "sha256": "d130f0bd64945173d4b9529236e1d0cf5c9c527af069b44b51be38762069d200",
+      "sha256": "76cc3474faf6bd7b4bd2fd7252f31f1d7e42b07fa89aaab675c976ff9d308fc2",
       "pixel_size": [
-        1486,
-        253
+        1173,
+        266
       ],
-      "display_width": 297
+      "display_width": 235
     },
     {
       "id": "stationary_mean",
@@ -25,12 +25,12 @@
     {
       "id": "changing_intensity",
       "file": "report/assets/equation_03_changing.png",
-      "sha256": "39c79e8bcc1028662154f0a8587c18b17f739248eed35cf79a66e405b0d2e873",
+      "sha256": "6b6e356d2ad2a5d9af2dc4d2492025fc167f6914f5fe35a3cd54d87f14928163",
       "pixel_size": [
-        1740,
-        253
+        1426,
+        266
       ],
-      "display_width": 348
+      "display_width": 285
     },
     {
       "id": "log_likelihood",

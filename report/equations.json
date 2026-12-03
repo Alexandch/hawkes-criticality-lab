@@ -3,8 +3,8 @@
     {
       "id": "hawkes_intensity",
       "file": "report/assets/equation_01_hawkes.png",
-      "latex": "\\lambda(t) = \\mu + n\\beta\\,\\sum_{t_i < t} \\exp\\left[-\\beta(t - t_i)\\right]",
-      "alt": "λ(t) = μ + nβ Σ(tᵢ < t) exp[-β(t - tᵢ)]"
+      "latex": "\\lambda(t) = \\mu + n\\beta\\,\\sum_{t_i < t} e^{-\\beta(t - t_i)}",
+      "alt": "λ(t) = μ + nβ Σ(tᵢ < t) e^(−β(t − tᵢ))"
     },
     {
       "id": "stationary_mean",
@@ -15,8 +15,8 @@
     {
       "id": "changing_intensity",
       "file": "report/assets/equation_03_changing.png",
-      "latex": "\\lambda(t) = \\mu(t) + \\beta\\,\\sum_{t_i < t} n(t_i)\\,\\exp\\left[-\\beta(t - t_i)\\right]",
-      "alt": "λ(t) = μ(t) + β Σ(tᵢ < t) n(tᵢ) exp[-β(t - tᵢ)]"
+      "latex": "\\lambda(t) = \\mu(t) + \\beta\\,\\sum_{t_i < t} n(t_i)\\,e^{-\\beta(t - t_i)}",
+      "alt": "λ(t) = μ(t) + β Σ(tᵢ < t) n(tᵢ) e^(−β(t − tᵢ))"
     },
     {
       "id": "log_likelihood",
@@ -46,7 +46,7 @@
       "id": "poisson_counts",
       "file": "report/assets/equation_08_poisson.png",
       "latex": "P(N_{\\Delta t}=k)=e^{-\\mu\\Delta t}\\frac{(\\mu\\Delta t)^k}{k!}",
-      "alt": "Вероятность k событий за интервал Δt равна exp(−μΔt) × (μΔt) в степени k / k!"
+      "alt": "Вероятность k событий за интервал Δt равна e^(−μΔt) × (μΔt)^k / k!"
     },
     {
       "id": "mean_absolute_error",
