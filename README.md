@@ -48,7 +48,7 @@
 **Процесс Хоукса** учитывает влияние прошлых событий. Его основная формула:
 
 <p align="center">
-  <img src="report/assets/equation_01_hawkes.png" alt="λ(t) = μ + nβ Σ(tᵢ &lt; t) e^(−β(t − tᵢ))" width="235">
+  <img src="report/assets/equation_01_hawkes_power.png" alt="λ(t) = μ + nβ Σ(tᵢ &lt; t) e^(−β(t − tᵢ))" width="313">
 </p>
 
 | Обозначение | Понятный смысл |
@@ -194,7 +194,7 @@ E[S] — средний размер цепочки, Var(S) — разброс �
 **Что предсказывали:** первое будущее пересечение уровня n=0.9, пока оно ещё не произошло, в пределах следующих 180 суток.
 
 <p align="center">
-  <img src="report/assets/equation_03_changing.png" alt="λ(t) = μ(t) + β Σ(tᵢ &lt; t) n(tᵢ) e^(−β(t − tᵢ))" width="285">
+  <img src="report/assets/equation_03_changing_power.png" alt="λ(t) = μ(t) + β Σ(tᵢ &lt; t) n(tᵢ) e^(−β(t − tᵢ))" width="383">
 </p>
 
 В опытах с переходом фон μ(t) и коэффициент n менялись по этапам. Вклад каждого прошедшего события затухал со временем и зависел от значения n в момент этого события, n(tᵢ).

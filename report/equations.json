@@ -2,7 +2,8 @@
   "equations": [
     {
       "id": "hawkes_intensity",
-      "file": "report/assets/equation_01_hawkes.png",
+      "file": "report/assets/equation_01_hawkes_power.png",
+      "font_size_pt": 22.5,
       "latex": "\\lambda(t) = \\mu + n\\beta\\,\\sum_{t_i < t} e^{-\\beta(t - t_i)}",
       "alt": "λ(t) = μ + nβ Σ(tᵢ < t) e^(−β(t − tᵢ))"
     },
@@ -14,7 +15,8 @@
     },
     {
       "id": "changing_intensity",
-      "file": "report/assets/equation_03_changing.png",
+      "file": "report/assets/equation_03_changing_power.png",
+      "font_size_pt": 22.5,
       "latex": "\\lambda(t) = \\mu(t) + \\beta\\,\\sum_{t_i < t} n(t_i)\\,e^{-\\beta(t - t_i)}",
       "alt": "λ(t) = μ(t) + β Σ(tᵢ < t) n(tᵢ) e^(−β(t − tᵢ))"
     },

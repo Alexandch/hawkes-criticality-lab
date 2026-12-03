@@ -38,11 +38,11 @@ def main():
     padding_x = round(10 * RENDER_DPI / DISPLAY_DPI)
     padding_y = round(6 * RENDER_DPI / DISPLAY_DPI)
     with rc_context({'mathtext.fontset':'stix','font.family':'STIXGeneral'}):
-        font = FontProperties(size=FONT_SIZE_PT)
         for definition in definitions:
             path=(root/definition['file']).resolve()
             if not path.is_relative_to(root/'report/assets'):raise ValueError('formula path escapes asset directory')
             buffer=io.BytesIO();tex=' '.join(definition['latex'].splitlines())
+            font = FontProperties(size=definition.get('font_size_pt', FONT_SIZE_PT))
             math_to_image('$'+tex+'$', buffer, prop=font, dpi=RENDER_DPI, format='png', color='#1f2328')
             buffer.seek(0)
             with Image.open(buffer) as image:

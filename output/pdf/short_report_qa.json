@@ -1,7 +1,7 @@
 {
   "successful": true,
   "pages": 17,
-  "sha256": "a64970c247216f12be80f0ec5f3adc302c7491482f40f08c14664cf4e0dc281e",
+  "sha256": "fb78cc1c3b1f59cf51f60488be6932fdcb9a4240cd30c22c6001b0ca91bafd86",
   "visual_reviewed_pages": [
     1,
     2,
@@ -25,23 +25,23 @@
   "replacement_character_pages": [],
   "missing_glyph_pages": [],
   "rendered_page_sha256": {
-    "exponential-final-01.png": "53eb82a54d29a6ab6b470fe8d1a4be05b2b1c0d3d31334ed73148e429392e75c",
-    "exponential-final-02.png": "e7a0f0393aadcbf692346d69c5020679c1e7ebd1b47a6389329c2f67dca40cea",
-    "exponential-final-03.png": "c02526931e0f29e9d9972aaea08e8fb31dfb01c8363a36e0c53ad6bb4367b7e9",
-    "exponential-final-04.png": "ff339c34af9324875e16c67ca11441cf85d6ced0ce88fd9fa5921d472c236c10",
-    "exponential-final-05.png": "2c8d04c5dc244a50fbfe4ad6ed033ee02fcc1bc0da380b1374d4e920ae3048f2",
-    "exponential-final-06.png": "9215d540560eec9eb87b6b892a6784e44b1456333e4c5f09aa9d73a7d1974552",
-    "exponential-final-07.png": "7e7c5e3d8295f9b2b297c2d013e9c8a097a63636f8f5cb37e56f46346c60eff2",
-    "exponential-final-08.png": "9e9fd32db259048225e686b3299527d038cddb61502fb8fc0b7ca53208f47c9b",
-    "exponential-final-09.png": "4ea14655cf64536cfa6ae55673d0a517ab72f20a98a8aa9777b8c39462fbb937",
-    "exponential-final-10.png": "0f4b06d8a51e71245a7036e2bc407ee21811d45205ddf32f33086ec4372a246f",
-    "exponential-final-11.png": "ae27dd2fae70329f9f369897261fe19b903fd93e9378f1a34e84033fb6864d62",
-    "exponential-final-12.png": "2808dcf077a1a82cf8f3011a8fbc9026a15c1b0860e34b5243a2c9dab218487e",
-    "exponential-final-13.png": "9392f8fb5574b6757e163a4e1f62a898ba3da5200478fb1976b0232c69eb78ea",
-    "exponential-final-14.png": "8948fb2d9cc1979dbcb7d82ccb9af0c21a9cf62afc07aa7f7d5ea32006dc514c",
-    "exponential-final-15.png": "145023815666c8279e055911e15b9f0f0b10aae99120c04f1a9a3b8be6fdb74f",
-    "exponential-final-16.png": "950853ffc0fb0de4a08dfacdc03580d2ce398989497a4b70a6da5e637a13678d",
-    "exponential-final-17.png": "e726e595727ce3328387e251bbee83bceeafdf2457e1564d30d245f77ec294d7"
+    "powers-large-01.png": "53eb82a54d29a6ab6b470fe8d1a4be05b2b1c0d3d31334ed73148e429392e75c",
+    "powers-large-02.png": "e7a0f0393aadcbf692346d69c5020679c1e7ebd1b47a6389329c2f67dca40cea",
+    "powers-large-03.png": "759c7581023464302dab1528bc818a21da59276b16be6c54d0e09ae332f64b19",
+    "powers-large-04.png": "ff339c34af9324875e16c67ca11441cf85d6ced0ce88fd9fa5921d472c236c10",
+    "powers-large-05.png": "2c8d04c5dc244a50fbfe4ad6ed033ee02fcc1bc0da380b1374d4e920ae3048f2",
+    "powers-large-06.png": "9215d540560eec9eb87b6b892a6784e44b1456333e4c5f09aa9d73a7d1974552",
+    "powers-large-07.png": "7e7c5e3d8295f9b2b297c2d013e9c8a097a63636f8f5cb37e56f46346c60eff2",
+    "powers-large-08.png": "9e9fd32db259048225e686b3299527d038cddb61502fb8fc0b7ca53208f47c9b",
+    "powers-large-09.png": "4ea14655cf64536cfa6ae55673d0a517ab72f20a98a8aa9777b8c39462fbb937",
+    "powers-large-10.png": "89821e7ebeb1be7a3f12e83961590db633ff7253aa7b8c2d7e8c8492239d4d04",
+    "powers-large-11.png": "ae27dd2fae70329f9f369897261fe19b903fd93e9378f1a34e84033fb6864d62",
+    "powers-large-12.png": "2808dcf077a1a82cf8f3011a8fbc9026a15c1b0860e34b5243a2c9dab218487e",
+    "powers-large-13.png": "9392f8fb5574b6757e163a4e1f62a898ba3da5200478fb1976b0232c69eb78ea",
+    "powers-large-14.png": "8948fb2d9cc1979dbcb7d82ccb9af0c21a9cf62afc07aa7f7d5ea32006dc514c",
+    "powers-large-15.png": "145023815666c8279e055911e15b9f0f0b10aae99120c04f1a9a3b8be6fdb74f",
+    "powers-large-16.png": "950853ffc0fb0de4a08dfacdc03580d2ce398989497a4b70a6da5e637a13678d",
+    "powers-large-17.png": "e726e595727ce3328387e251bbee83bceeafdf2457e1564d30d245f77ec294d7"
   },
-  "notes": "All 17 pages rendered at 90 dpi. Reviewed pages 3 and 10 with standardized exponential notation. All other page renders match the prior reviewed edition."
+  "notes": "All 17 pages rendered at 90 dpi. Reviewed the enlarged Hawkes formulas on pages 3 and 10. All other renders match the prior reviewed edition."
 }
