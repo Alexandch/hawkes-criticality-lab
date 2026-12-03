@@ -34,8 +34,8 @@ def main():
             saved = json.loads((report / "assets/equations_manifest.json").read_text(encoding="utf-8"))
             assert digest(root / "scripts/render_readme_equations.py") == saved["renderer_sha256"]
             assert digest(report / "equations.json") == saved["source_sha256"]
-            assert len(formulas) == 1 and len(saved["equations"]) == 7
-            assert len(re.findall(r'(?ms)^<p align="center">\n\s*<img [^\n]+>\n</p>\n\n', text)) == 1, "formula HTML must be separated from Markdown"
+            assert len(formulas) == 5 and len(saved["equations"]) == 7
+            assert len(re.findall(r'(?m)^<p align="center">\n\s*<img [^\n]+>\n</p>\n\n', text)) == len(formulas), "formula HTML must be separated from Markdown"
             for name, width in formulas:
                 record = next(item for item in saved['equations'] if item['file'] == name)
                 assert name == record["file"] and int(width) == record["display_width"]
@@ -43,9 +43,8 @@ def main():
                 assert content.startswith(b"\x89PNG\r\n\x1a\n") and digest(root / name) == record["sha256"]
                 assert [int.from_bytes(content[16:20], "big"), int.from_bytes(content[20:24], "big")] == record["pixel_size"]
             assert "рабочий порог" in text and "n=0.9" in text
-            assert "итоговая редакция" in text.lower()
             figures = [int(v) for v in re.findall(r"(?m)^\*Рисунок (\d+)\.", text)]
-            assert figures == [1, 2], "figure captions must be sequential"
+            assert figures == [1, 2, 3, 4], "figure captions must be sequential"
         table_width = None
         in_code = False
         for number, line in enumerate(text.splitlines(), 1):

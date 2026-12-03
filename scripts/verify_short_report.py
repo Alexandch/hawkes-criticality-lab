@@ -45,7 +45,11 @@ def verify(root):
                 for row in [block['headers']]+block['rows']:
                     needle='| '+' | '.join(row)+' |';position=text.index(needle,position)+len(needle)
             else:raise ValueError(kind)
-    assert figure_numbers==[1,2] and equations==['hawkes_intensity']
+    assert figure_numbers == [1, 2, 3, 4]
+    assert equations == ['hawkes_intensity', 'stationary_mean', 'log_likelihood', 'cluster_moments', 'warning_horizon']
+    saved_equations = json.loads((root/'report/assets/equations_manifest.json').read_text(encoding='utf-8'))
+    equation_files = {item['id']: item['file'] for item in saved_equations['equations']}
+    assert re.findall(r'<img src="(report/assets/equation_[^"\n]+\.png)"', text) == [equation_files[name] for name in equations]
     assert '$' not in text and len(re.findall(r'(?m)^# ',text))==1
     for phrase in ('Метод максимального правдоподобия (MLE)','Средняя абсолютная ошибка (MAE)',
                    'Доля ложных срабатываний (FPR)','Пример для объяснения, не результат проекта',

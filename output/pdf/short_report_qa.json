@@ -1,7 +1,7 @@
 {
   "successful": true,
   "pages": 16,
-  "sha256": "4dff8a8539c0624744e7e615f38d5978fa79836422c913080431bd60bfbf39b0",
+  "sha256": "7d357ccc7f86d7d27d3536fb31fc5b8e24f654bfb15eb17c40fc850d7c5659bf",
   "visual_reviewed_pages": [
     1,
     2,
@@ -24,22 +24,22 @@
   "replacement_character_pages": [],
   "missing_glyph_pages": [],
   "rendered_page_sha256": {
-    "merged-01.png": "f1e5238b915198e3c44320134b60282950f1746dad6d87499cd5dcf1a7c40e3d",
-    "merged-02.png": "f0c22dcaadc88106a5f2748766310edaeff7956ea0c3bb3a8214e1c847966ebc",
-    "merged-03.png": "3b802f0e89ab33be421d3e251f96b622f9a94a6c80899e4f0ae1112578e09322",
-    "merged-04.png": "4c7682eb8ab91f85c999080ccfe155e26497f193286635688e069ccc0469c090",
-    "merged-05.png": "c4e116ea89febcac5c53ac79eac5cc5f05305322bd3bc0db9557b760853e87ee",
-    "merged-06.png": "ac91f88f5da702cb2f815cc8bb7c6a9f894dad33376cd91a9a97ab426abc0399",
-    "merged-07.png": "ba3cd20b38a3dfaa9282e274909ea33626a95abdb0acd3ad459f54aad89dfd21",
-    "merged-08.png": "9327f67a26dde0e92ae051de23eeebaf7c385e4cea04828548fafa56b1046413",
-    "merged-09.png": "1b7fc839e79a1a97a9318cf4f6b54d5f71afbcf0d9267cb925bf9af30eec54f9",
-    "merged-10.png": "eabc01b66a4bf35a48242dddfc5923c0aeafbe8353f3770f3f551b40ddd49fd6",
-    "merged-11.png": "f0e911851204036f4488ff222ea87090b9fca23a6d74fc8e414858612f13c9a2",
-    "merged-12.png": "845773ae7b2501a09be5d938d0dee6360b166fbd5c96aa1263d5e52fe3b6d006",
-    "merged-13.png": "1026b08a315b1b91fcd51476fe306646f6036945f00c1a20b329028e0afec14f",
-    "merged-14.png": "27db4806c07aab783ddf10ec3e553d193371eb326439350f834835e957051bd3",
-    "merged-15.png": "8ff2ce6cc740a9aa2cf61fd22895a594a6a7e2016570746655fe3b09569a4ac8",
-    "merged-16.png": "414713f0eef8b8cf9393ccc858e1373939acec07bb75f62d180acd0ac6fa096a"
+    "illustrated-release-01.png": "ffcbf020a87d4afdf411eb55988d6639c1873c1250bd89b73731bc81995eacd7",
+    "illustrated-release-02.png": "f0c22dcaadc88106a5f2748766310edaeff7956ea0c3bb3a8214e1c847966ebc",
+    "illustrated-release-03.png": "9ba14edc6db32901cb9ceb10f886216f4842ce99b78223e29f3abfac04fb1956",
+    "illustrated-release-04.png": "2928613dea0192d59384b4425fe9728a636e1f171bd10082600b1ccbf991eba6",
+    "illustrated-release-05.png": "c4e116ea89febcac5c53ac79eac5cc5f05305322bd3bc0db9557b760853e87ee",
+    "illustrated-release-06.png": "ac91f88f5da702cb2f815cc8bb7c6a9f894dad33376cd91a9a97ab426abc0399",
+    "illustrated-release-07.png": "ba3cd20b38a3dfaa9282e274909ea33626a95abdb0acd3ad459f54aad89dfd21",
+    "illustrated-release-08.png": "0f495a38565fd529734b8be5a0b86f3c3d8b0bf087846bd04d6b38f12a406524",
+    "illustrated-release-09.png": "20f5b024075ed9575f2b179d03f38099188ad992c5afeb6c2465b03f8704d880",
+    "illustrated-release-10.png": "eabc01b66a4bf35a48242dddfc5923c0aeafbe8353f3770f3f551b40ddd49fd6",
+    "illustrated-release-11.png": "f0e911851204036f4488ff222ea87090b9fca23a6d74fc8e414858612f13c9a2",
+    "illustrated-release-12.png": "2992b6fcdabf16048c6e6f62650a7e65c6d70531b7c737f7b9a42f91bc9f4b81",
+    "illustrated-release-13.png": "1026b08a315b1b91fcd51476fe306646f6036945f00c1a20b329028e0afec14f",
+    "illustrated-release-14.png": "27db4806c07aab783ddf10ec3e553d193371eb326439350f834835e957051bd3",
+    "illustrated-release-15.png": "8ff2ce6cc740a9aa2cf61fd22895a594a6a7e2016570746655fe3b09569a4ac8",
+    "illustrated-release-16.png": "414713f0eef8b8cf9393ccc858e1373939acec07bb75f62d180acd0ac6fa096a"
   },
-  "notes": "All 16 pages rendered at 90 dpi and visually inspected. After preserving upstream archive wording, page 1 was reviewed again; pages 2-16 are byte-identical rendered images. No clipping, overlap or missing glyphs."
+  "notes": "All pages rendered at 90 dpi. Changed pages 1, 3, 4, 8, 9 and 12 inspected. Other page renders are byte-identical to the visually reviewed prior edition. Four charts and five equations; no clipping or missing glyphs."
 }
