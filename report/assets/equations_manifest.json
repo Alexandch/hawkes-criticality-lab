@@ -1,106 +1,106 @@
 {
-  "source_sha256": "832e63c093c3527716415357688a7f5bbe44f84163e838cc3cfbe4b516476ea5",
-  "renderer_sha256": "ad16771b55a48af3cab7e497d975fd55ff922883055718338173af3e5aade7c8",
+  "source_sha256": "aa11662a31b371b90a362d86be5b10f4b7d8bfd9591b41c4dd11d71e0457b4c6",
+  "renderer_sha256": "7f4d91deaa8b28a43bd18d2ad69404c5ffcad15a6580e6495a9671313cfde75a",
   "equations": [
     {
       "id": "hawkes_intensity",
       "file": "report/assets/equation_01_hawkes.png",
-      "sha256": "56d87eb07fe4b6999d7066ada04c70dcb997e8d0711052f4cb5904ee207d6f90",
+      "sha256": "d130f0bd64945173d4b9529236e1d0cf5c9c527af069b44b51be38762069d200",
       "pixel_size": [
-        1018,
-        177
+        1486,
+        253
       ],
-      "display_width": 271
+      "display_width": 297
     },
     {
       "id": "stationary_mean",
       "file": "report/assets/equation_02_mean.png",
-      "sha256": "14b5b35648e6042f6c2ade4c6b775e7023af5f5f3a657efd67cc83fdb5b2a3a4",
+      "sha256": "0628875986df38e80354ec27ce053852d2c0de199ca644431b5f13740ccc7fac",
       "pixel_size": [
-        334,
-        143
+        446,
+        206
       ],
       "display_width": 89
     },
     {
       "id": "changing_intensity",
       "file": "report/assets/equation_03_changing.png",
-      "sha256": "50e747d951a86de78010815aee8bed46d822776fb23a0da303449d2fd9ec8b30",
+      "sha256": "39c79e8bcc1028662154f0a8587c18b17f739248eed35cf79a66e405b0d2e873",
       "pixel_size": [
-        1180,
-        177
+        1740,
+        253
       ],
-      "display_width": 315
+      "display_width": 348
     },
     {
       "id": "log_likelihood",
       "file": "report/assets/equation_04_likelihood.png",
-      "sha256": "66da2ecea91ad2be74ed6dbb9157eff382ac1cc7a49705176ce906d603322945",
+      "sha256": "5cac2ac1b7021bcce7546573581056f0559026b8204c636bd7e202bd8c75d882",
       "pixel_size": [
-        1130,
-        223
+        1613,
+        320
       ],
-      "display_width": 301
+      "display_width": 323
     },
     {
       "id": "warning_horizon",
       "file": "report/assets/equation_05_horizon.png",
-      "sha256": "3485140969cfeef9710de445126973724b3e040bc41861f7546e393ce7cde2a3",
+      "sha256": "a2bd1b0d4e828af825755adbb6c38ee9feafeaf80e333daf7323e06a3dc084cd",
       "pixel_size": [
-        489,
-        114
+        673,
+        153
       ],
-      "display_width": 130
+      "display_width": 135
     },
     {
       "id": "cluster_moments",
       "file": "report/assets/equation_06_clusters.png",
-      "sha256": "5f8ab4351b62d0a4f0e9bc5ed54b33bbfa57fb7f258996c6c13fd996860039f7",
+      "sha256": "5de484c9ac171b08069bb364e43e0ebf403d1d621b5dd8eeaca489d4f0770e16",
       "pixel_size": [
-        1072,
-        156
+        1420,
+        220
       ],
-      "display_width": 286
+      "display_width": 284
     },
     {
       "id": "district_mean",
       "file": "report/assets/equation_07_district.png",
-      "sha256": "6e11bbf121e3bd6aa6adc4eb831a4c05e03201cd0575b8a5a250fd8ff42d5284",
+      "sha256": "76ee14758a7378adfc31c048e6157bad32242f8ded82bcbb3dcd3c52a64f671d",
       "pixel_size": [
-        1989,
-        193
+        2800,
+        280
       ],
-      "display_width": 530
+      "display_width": 560
     },
     {
       "id": "poisson_counts",
       "file": "report/assets/equation_08_poisson.png",
-      "sha256": "c99f6ff490dc0e966eb71b77da6739c22e9c00617df7c6925508dca528e86957",
+      "sha256": "bbb2378c28f7335961f8ae56e52d5bcc2d2244899030c417443c860d25904af3",
       "pixel_size": [
-        764,
-        156
+        1126,
+        226
       ],
-      "display_width": 204
+      "display_width": 225
     },
     {
       "id": "mean_absolute_error",
       "file": "report/assets/equation_09_absolute_error.png",
-      "sha256": "7b8fc3f69b3c2c473f8856b000193fbc401d8fa1dde6eee15a23093aca07d178",
+      "sha256": "d5ce38a2faea627e65d2b452910e3397dce1e69249ab11f14793689d8301b477",
       "pixel_size": [
-        693,
-        227
+        1020,
+        326
       ],
-      "display_width": 185
+      "display_width": 204
     },
     {
       "id": "excess_threshold",
       "file": "report/assets/equation_10_excess_threshold.png",
-      "sha256": "d9d95a80de916f16a9a5b3c91989f24fbc3a8cb87dd9ece13c9b822a5d255962",
+      "sha256": "fdb6b29d2509cdd788123e5771e2066115dd4d5c00465c24de2f6a1da8eaa91f",
       "pixel_size": [
-        751,
-        118
+        1106,
+        166
       ],
-      "display_width": 200
+      "display_width": 221
     }
   ]
 }

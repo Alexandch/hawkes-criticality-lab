@@ -1,7 +1,7 @@
 {
   "successful": true,
   "pages": 17,
-  "sha256": "56b108a21435f92657cc45a6de49d53dbf707687c75aabba4533ffbbd2dc92d0",
+  "sha256": "ff4e7911875c0ee993bf2a67dadc4fe3d30105434a2da2512abb7d1139f2af13",
   "visual_reviewed_pages": [
     1,
     2,
@@ -25,23 +25,23 @@
   "replacement_character_pages": [],
   "missing_glyph_pages": [],
   "rendered_page_sha256": {
-    "expanded-20261204-01.png": "53eb82a54d29a6ab6b470fe8d1a4be05b2b1c0d3d31334ed73148e429392e75c",
-    "expanded-20261204-02.png": "e7a0f0393aadcbf692346d69c5020679c1e7ebd1b47a6389329c2f67dca40cea",
-    "expanded-20261204-03.png": "7ba3e43ef93d839bd88951996e30e2d6ee0e009bd640401721fecb5ade3b9664",
-    "expanded-20261204-04.png": "0c949f7d0c008c569a1f0b64b005c3845794d5af824ad69b9c1f9a9e71e99b11",
-    "expanded-20261204-05.png": "2c8d04c5dc244a50fbfe4ad6ed033ee02fcc1bc0da380b1374d4e920ae3048f2",
-    "expanded-20261204-06.png": "7f30c580cb18e0dfecf58b8c19de604ecdb7aa336af1737b2d9070c61c7aa764",
-    "expanded-20261204-07.png": "7e7c5e3d8295f9b2b297c2d013e9c8a097a63636f8f5cb37e56f46346c60eff2",
-    "expanded-20261204-08.png": "9e9fd32db259048225e686b3299527d038cddb61502fb8fc0b7ca53208f47c9b",
-    "expanded-20261204-09.png": "1fb0effc70c3ef2ff3faceaa4221b6f8a0ec84c87a2196022e2b4dbe2f6d0e61",
-    "expanded-20261204-10.png": "459464c1fd72bee51cd5e22b6d413d4c39c788e4239e8f856949b8d245e3b088",
-    "expanded-20261204-11.png": "cc21fa6718b328eadf013450cdf27485cc2fc54e28d943ca0f8f5447ea31fa0f",
-    "expanded-20261204-12.png": "2808dcf077a1a82cf8f3011a8fbc9026a15c1b0860e34b5243a2c9dab218487e",
-    "expanded-20261204-13.png": "9392f8fb5574b6757e163a4e1f62a898ba3da5200478fb1976b0232c69eb78ea",
-    "expanded-20261204-14.png": "8948fb2d9cc1979dbcb7d82ccb9af0c21a9cf62afc07aa7f7d5ea32006dc514c",
-    "expanded-20261204-15.png": "145023815666c8279e055911e15b9f0f0b10aae99120c04f1a9a3b8be6fdb74f",
-    "expanded-20261204-16.png": "950853ffc0fb0de4a08dfacdc03580d2ce398989497a4b70a6da5e637a13678d",
-    "expanded-20261204-17.png": "e726e595727ce3328387e251bbee83bceeafdf2457e1564d30d245f77ec294d7"
+    "equations-final-01.png": "53eb82a54d29a6ab6b470fe8d1a4be05b2b1c0d3d31334ed73148e429392e75c",
+    "equations-final-02.png": "e7a0f0393aadcbf692346d69c5020679c1e7ebd1b47a6389329c2f67dca40cea",
+    "equations-final-03.png": "55a41213dd2c58a2265c4d36e42d956f77a5f5f490e733814cc267a4d1d908d1",
+    "equations-final-04.png": "ff339c34af9324875e16c67ca11441cf85d6ced0ce88fd9fa5921d472c236c10",
+    "equations-final-05.png": "2c8d04c5dc244a50fbfe4ad6ed033ee02fcc1bc0da380b1374d4e920ae3048f2",
+    "equations-final-06.png": "9215d540560eec9eb87b6b892a6784e44b1456333e4c5f09aa9d73a7d1974552",
+    "equations-final-07.png": "7e7c5e3d8295f9b2b297c2d013e9c8a097a63636f8f5cb37e56f46346c60eff2",
+    "equations-final-08.png": "9e9fd32db259048225e686b3299527d038cddb61502fb8fc0b7ca53208f47c9b",
+    "equations-final-09.png": "4ea14655cf64536cfa6ae55673d0a517ab72f20a98a8aa9777b8c39462fbb937",
+    "equations-final-10.png": "64dc03170ca3f7c626c95681b6aa9b079e4e6499798059f912b720bb55abc023",
+    "equations-final-11.png": "ae27dd2fae70329f9f369897261fe19b903fd93e9378f1a34e84033fb6864d62",
+    "equations-final-12.png": "2808dcf077a1a82cf8f3011a8fbc9026a15c1b0860e34b5243a2c9dab218487e",
+    "equations-final-13.png": "9392f8fb5574b6757e163a4e1f62a898ba3da5200478fb1976b0232c69eb78ea",
+    "equations-final-14.png": "8948fb2d9cc1979dbcb7d82ccb9af0c21a9cf62afc07aa7f7d5ea32006dc514c",
+    "equations-final-15.png": "145023815666c8279e055911e15b9f0f0b10aae99120c04f1a9a3b8be6fdb74f",
+    "equations-final-16.png": "950853ffc0fb0de4a08dfacdc03580d2ce398989497a4b70a6da5e637a13678d",
+    "equations-final-17.png": "e726e595727ce3328387e251bbee83bceeafdf2457e1564d30d245f77ec294d7"
   },
-  "notes": "All 17 pages rendered at 90 dpi. Reviewed the added page and 10 modified page bodies; other page bodies identical to prior reviewed renders. All footers, 10 charts and 9 equations checked."
+  "notes": "All 17 pages rendered at 90 dpi. The six pages with updated equations were visually inspected. All other page renders match the prior reviewed edition. Nine formula images and ten figures in the PDF."
 }
